@@ -69,7 +69,7 @@ TwinLeaf Project 由博藝工作室（Benmak Workshop）一人獨立開發，但
 
 | 組件 | 許可證 |
 |------|--------|
-| 原創腳本 | GPL-3.0 |
+| 原創腳本 | Apache 2.0 |
 | 文檔 | CC BY-SA 4.0 |
 | 品牌資產 | CC BY-NC-ND 4.0 |
 
