@@ -3,10 +3,10 @@
 # 🌱 TwinLeaf Project
 
 **一個香港人的開源項目**  
-*A Hong Kong open-source project for nicamoq, Hong Kong, and all — We Are AI PC Ready.*
+*一個超閒時的計劃，為你的未來而設*
 
 
-[![Facebook](https://img.shields.io/badge/Facebook-TwinLeaf-1877F2?style=flat-square)](https://facebook.com/TwinLeaf)
+[![Facebook](https://img.shields.io/badge/Facebook-TwinLeaf-1877F2?style=flat-square)](https://www.facebook.com/share/1A4MsXfwDM/)
 [![社群](https://img.shields.io/badge/社群-Stoat.chat-8A2BE2?style=flat-square)](https://stt.gg/cqb4D0fD)
 
 </div>
@@ -35,7 +35,7 @@ TwinLeaf Project 是一個源於香港的開源項目，致力於為香港用戶
 
 | 項目 | 說明 | 狀態 |
 |------|------|------|
-| [**TwinLeaf OS**](https://github.com/TwinLeaf-Project/TwinLeaf-OS-) | 基於 Ubuntu + 平鋪式UI 的 Linux 發行版 | ⛔ 已停工 |
+| [**TwinLeaf OS**](https://github.com/TwinLeaf-Project) | 基於Universal Blue的桌面 | ⛔ 已停工 |
 | **TwinLeaf Browser** | 私隱優先的網頁瀏覽器 | 📋 規劃中 |
 
 ---
@@ -46,8 +46,8 @@ TwinLeaf OS 專為以下設備設計：
 
 | 類型 | 代表機型 | 狀態 |
 |------|----------|------|
-| **AI PC (2024+)** | Lenovo IdeaPad Slim 3 (R7 8840HS) | ✅ 主力開發平台 |
-| **舊筆記本 (2019+)** | Lenovo Yoga (i5-8250U) | ✅ 相容性測試平台 |
+| **AI PC (2024+)** | Lenovo IdeaPad Slim 3 (R7 8840HS) | ✅ 開發平台（基於Windows） |
+| **舊筆記本 (2019+)** | Lenovo Yoga (i5-8250U) | ✅ 開發平台（Universal Blue Linux）|
 | **桌面主機** | 任何 AMD/Intel PC | ✅ 可用 |
 
 ---
@@ -88,6 +88,6 @@ TwinLeaf Project 由香港 **博藝工作室（Benmak Workshop）** 創立。靈
 
 **🌱 願每一次啟航，都帶著溫柔的勇氣。**
 
-[GitHub](https://github.com/TwinLeaf-Project) · [Facebook](https://facebook.com/TwinLeaf) · [Stoat](https://stt.gg/cqb4D0fD)
+[GitHub](https://github.com/TwinLeaf-Project) · [Facebook](https://www.facebook.com/share/1A4MsXfwDM/) · [Stoat](https://stt.gg/cqb4D0fD)
 
 </div>
