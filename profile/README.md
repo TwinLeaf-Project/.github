@@ -35,7 +35,7 @@ TwinLeaf Project 是一個源於香港的開源項目，致力於為香港用戶
 
 | 項目 | 說明 | 狀態 |
 |------|------|------|
-| [**TwinLeaf OS**](https://github.com/TwinLeaf-Project) | 基於Universal Blue的桌面 | ⛔ 已停工 |
+| [**TwinLeaf Desktop**](https://github.com/TwinLeaf-Project/twinleaf-desktop) | 基於Universal Blue的桌面 | 🔧 工程中 |
 | **TwinLeaf Browser** | 私隱優先的網頁瀏覽器 | 📋 規劃中 |
 
 ---
